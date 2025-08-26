@@ -1,0 +1,516 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font: 400 18px/28px "Inter", sans-serif;
+    background: #EFEFF2;
+    color: #19191c;
+    position: relative;
+}
+
+.container{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.wraper{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Cтилізація хедера */
+
+.header{
+    padding-top: 36px;
+}
+
+.head__logo{
+    display: flex;
+    align-items: center;
+}
+
+.head__logo-img{
+    margin-right: 14px;
+}
+
+.head__logo_link{
+    display: flex;
+    align-items: center;
+    font-weight: 800;
+    color: inherit;
+    text-decoration: none;
+    font-size: 24px;
+    line-height: 30px;
+}
+
+.head__nav{
+    padding: 0;
+    margin-left: 20px;
+}
+
+.head__nav-list{
+   display: flex;
+   list-style: none;
+   gap: 48px;
+   font-weight: 600; 
+}
+
+.head__nav-list>li>a{
+    text-decoration: none;
+    color:inherit;
+}
+
+.head_right{
+    display: flex;
+    gap: 48px;
+    text-align: center;
+    align-items: center;
+}
+
+.header_btn{
+    background-color: #19191c;
+    padding: 12px 37px;
+    text-decoration: none;
+    color:#EFEFF2; 
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 22px;
+}
+
+.header_link{
+    color: #19191c;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* cтилизация офера */
+
+.offer{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    background: url(../img/gradient.png) no-repeat;
+}
+
+.offer__holder{
+    position: relative;
+   background: url(../img/Rectangle_107.png) no-repeat 950px 330px;
+   padding: 40px 0px 100px 0px;
+   z-index: 10;
+}
+
+.offer_lable-month::after{
+   content:'';
+   border-bottom: 3px solid #504DEE;
+   display: block;
+   width: 80px;
+}
+
+.offer_lable-month{
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+.block_photo-fon{
+    position: absolute;
+    right: -150px;
+    bottom: 0px;
+    width: 700px;
+    z-index: 5;
+} 
+
+.offer__list{
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 20;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+}
+
+.offer__photo_label{
+    border: 2px solid #19191c;
+    padding: 16px 36px;
+    text-align: center;
+}
+
+.Mar{
+    position: absolute;
+    top: 126px;
+    right: 0px;
+}
+
+.Illus{
+    position: absolute;
+    top: 80px;
+    right: 220px;
+}
+
+.Anim{
+    position: absolute;
+    top: 166px;
+    right: 400px;
+}
+
+.Prog{
+    position: absolute;
+    top: 260px;
+    right: 480px;
+}
+
+.Des{
+    position: absolute;
+    top: 370px;
+    right: 520px;
+}
+
+.Phot{
+    position: absolute;
+    top: 480px;
+    right: 540px;
+}
+
+.offer_title-gerl{
+    font-size: 58px;
+    line-height: 100%;
+    color: #19191c;
+    margin-bottom: 28px;
+    margin-top: 2px;
+}
+
+.offer_description-gerl{
+    width: 640px;
+    margin-bottom: 60px;
+    font-style: 18px;
+    font-weight: 400;
+    line-height: 28px;
+}
+
+.offer_btn{
+    background-color: #504DEE;
+    font-size: 18px;
+    line-height: 100%;
+    font-weight: 700;
+    color: #FBFBFC;
+    padding: 16px 37px;
+    margin-bottom: 60px;
+}
+
+.offer_level{
+    margin-bottom: 10px;
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.offer_date{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.days{
+    margin-right: 12px;
+}
+
+/* Секция "screen__profession" */
+
+.screen__profession{
+    background-color: #FBFBFC;
+    color: #19191c;
+    position: relative;
+    z-index: 10;
+    padding-top: 160px;
+}
+
+.screen__profession_left-part{
+    max-width: 588px;
+}
+
+.screen__profession_right-part{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+}
+
+.screen__profession_title{
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 28px;
+}
+
+.screen__profession_subscribe{
+    font-style: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color:#6D6D77
+}
+
+.screen__profession_label-price{
+     font-size: 58px;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 0px;
+}
+
+.screen__profession_label-name{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #19191c;
+    margin-bottom: 20px;
+}
+
+.screen__profession_label-text{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #6D6D77;
+}
+
+.screen__profession_label-line{
+    width: 178px;
+    height: 4px;
+    background-color: #19191c;
+    border-radius: 2px;
+    margin-bottom: 20px;
+}
+
+.screen__profession_cards{
+    display: flex;
+    margin-top: 168px;
+    gap: 20px;
+}
+
+.screen__profession_card1{
+    max-width: 467px;
+    background-color: #DEEFE4;
+    padding: 68px 50px;
+}
+
+.screen__profession_card2{
+     max-width: 467px;
+    background-color: #F3F3D7;
+    padding: 68px 50px;
+}
+
+.screen__profession_card3{
+     max-width: 467px;
+    background-color: #EFDEEE;
+    padding: 68px 50px;
+}
+
+.screen__profession_card-title{
+     font-size: 34px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #19191c;
+    margin-bottom: 28px;
+}
+
+.screen__profession_card-line{
+    width: 371px;
+    height: 4px;
+    background-color: #19191c;
+    border-radius: 2px;
+    margin-bottom: 12px;
+}
+
+/* Стилизация секции "screen__tariff-plan" */
+
+.screen__tariff-plan{
+    background-color: #FBFBFC;
+    padding: 170px 0px;
+}
+
+.screen__tariff-plan_cards-title{
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 100px;
+}
+
+.screen__tariff-plan_card-title{
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 47px;
+}
+
+.screen__tariff-plan_card1{
+     max-width: 467px;
+    background-color: #DEEFE4;
+    padding: 50px 68px;
+}
+
+.screen__tariff-plan_card2{
+     max-width: 467px;
+    background-color: #504DEE;
+    color: #FBFBFC;
+    padding: 50px 68px;
+}
+
+.screen__tariff-plan_card3{
+     max-width: 467px;
+    background-color: #DEEFE4;
+    padding: 50px 68px;
+}
+
+.screen__tariff-plan_card-offers-list{
+    list-style: square;
+}
+
+.screen__tariff-plan_card-offers-list>.empty{
+    list-style: none;
+    height: 30px;
+}
+
+.screen__tariff-plan_card-offers-list > li{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 22px;
+}
+
+.screen__tariff-plan_card-label{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 26px;
+    margin-bottom: 3px;
+    color: #6D6D77; 
+}
+
+.screen__tariff-plan_card2-label{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 26px;
+    margin-bottom: 3px;
+    color: #FBFBFC; 
+}
+
+.screen__tariff-plan_card2-price{
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 18px;
+    color: #FBFBFC;
+}
+
+.screen__tariff-plan_card-price{
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 18px;
+    color: #19191c;
+}
+
+.screen__tariff-plan_card-btn{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 26px;
+    padding: 16px 36px;
+    border-radius: 2px;
+    color: #FBFBFC;
+    background-color: #19191c;
+}
+
+.screen__tariff-plan_card2-btn{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 26px;
+    padding: 16px 36px;
+    border-radius: 2px;
+    color: #504DEE;
+    background-color: #FBFBFC;
+}
+
+/* Стилізація футера */
+
+.footer{
+    background-color: #19191c;
+    padding-top: 60px;
+    padding-bottom: 20px;
+}
+
+.footer__siteMap{
+   display: flex; 
+}
+
+.siteMap__col_logo-link-name{
+    display: flex;
+    gap: 12px;
+    margin-bottom: 43px;
+    font-size: 18px;
+    color: #EFEFF2;
+    align-items: center;
+    text-decoration: none;
+}
+
+.siteMap__col_logo-link{
+    display: block;
+    font-size: 24px;
+    line-height: 100%;
+    font-weight: 600;
+    color: #EFEFF2;
+    margin-bottom: 28px;
+    text-decoration: none;
+    
+}
+
+.siteMap__col_title{
+    font-size: 24px;
+    line-height: 100%;
+    font-weight: 600;
+    color: #EFEFF2;
+    margin-bottom: 28px;
+}
+
+.siteMap__col_list>li{
+    margin-bottom: 28px;
+}
+
+.siteMap__col_list>li>a{
+    font-size: 18px;
+    line-height: 28px;
+    color: #EFEFF2;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.siteMap__col_logo{
+    width: 255px;
+}
+
+
+.footer__botem_copyright{
+    width: 443px;
+    display: flex;
+    align-items: center;
+    color: #EFEFF2;
+    text-align: center;
+    margin: 0 auto;
+    color: #6D6D77;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 100px;
+    line-height: 28px;
+}
+
+.footer__botem_copyright-link{
+     color: #6D6D77;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    margin-right: 28px;
+}
